@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="customer-address" name="CustomerAddress">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="customer" value="Customer" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="480" height="232" as="geometry"/>
+        </mxCell>
+        <mxCell id="customer-attrs" value="- id : Long&#xa;- name : String&#xa;- email : String&#xa;- address : Address" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;fontColor=#000000;" vertex="1" parent="customer">
+          <mxGeometry y="28" width="480" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="customer-line" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="customer">
+          <mxGeometry y="108" width="480" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="customer-methods" value="+ Customer()&#xa;+ Customer(id : Long, name : String, email : String, address : Address)&#xa;+ getId() : Long&#xa;+ getName() : String&#xa;+ getEmail() : String&#xa;+ getAddress() : Address" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;fontColor=#000000;" vertex="1" parent="customer">
+          <mxGeometry y="116" width="480" height="116" as="geometry"/>
+        </mxCell>
+        <mxCell id="address" value="Address" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="380" width="480" height="196" as="geometry"/>
+        </mxCell>
+        <mxCell id="address-attrs" value="- street : String&#xa;- city : String&#xa;- postcode : String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;fontColor=#000000;" vertex="1" parent="address">
+          <mxGeometry y="28" width="480" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="address-line" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="address">
+          <mxGeometry y="90" width="480" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="address-methods" value="+ Address()&#xa;+ Address(street : String, city : String, postcode : String)&#xa;+ getStreet() : String&#xa;+ getCity() : String&#xa;+ getPostcode() : String" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;fontColor=#000000;" vertex="1" parent="address">
+          <mxGeometry y="98" width="480" height="98" as="geometry"/>
+        </mxCell>
+        <mxCell id="assoc" value="" style="endArrow=open;endFill=0;endSize=12;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="customer" target="address">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
