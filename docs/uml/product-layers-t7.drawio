@@ -1,0 +1,66 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="tutorial7" name="Tutorial7">
+    <mxGraphModel dx="1000" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="controller" value="ProductController" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="460" height="178" as="geometry"/>
+        </mxCell>
+        <mxCell id="controller-attrs" value="- productService : ProductService" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;fontColor=#000000;" vertex="1" parent="controller">
+          <mxGeometry y="28" width="460" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="controller-line" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="controller">
+          <mxGeometry y="54" width="460" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="controller-methods" value="+ getAllProducts() : List&lt;Product&gt;&#xa;+ getProductById(id : Long) : Product&#xa;+ addProduct(product : DigitalProduct) : Product&#xa;+ deleteProduct(id : Long) : void&#xa;+ search(name : String) : List&lt;Product&gt;&#xa;+ getSummaries() : List&lt;String&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;fontColor=#000000;" vertex="1" parent="controller">
+          <mxGeometry y="62" width="460" height="116" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="service" value="ProductService" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="290" width="460" height="178" as="geometry"/>
+        </mxCell>
+        <mxCell id="service-attrs" value="- repository : ProductRepository" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;fontColor=#000000;" vertex="1" parent="service">
+          <mxGeometry y="28" width="460" height="26" as="geometry"/>
+        </mxCell>
+        <mxCell id="service-line" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="service">
+          <mxGeometry y="54" width="460" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="service-methods" value="+ getAllProducts() : List&lt;Product&gt;&#xa;+ getProductById(id : Long) : Product&#xa;+ addProduct(product : Product) : Product&#xa;+ deleteProduct(id : Long) : void&#xa;+ findByName(name : String) : List&lt;Product&gt;&#xa;+ getAllSummaries() : List&lt;String&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;fontColor=#000000;" vertex="1" parent="service">
+          <mxGeometry y="62" width="460" height="116" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="repo" value="«interface»&lt;br&gt;ProductRepository" style="swimlane;html=1;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="540" width="460" height="124" as="geometry"/>
+        </mxCell>
+        <mxCell id="repo-methods" value="+ findAll() : List&lt;Product&gt;&#xa;+ findById(id : Long) : Optional&lt;Product&gt;&#xa;+ save(product : Product) : Product&#xa;+ delete(id : Long) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;fontColor=#000000;" vertex="1" parent="repo">
+          <mxGeometry y="44" width="460" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="inmem" value="InMemoryProductRepository" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="40" y="740" width="460" height="160" as="geometry"/>
+        </mxCell>
+        <mxCell id="inmem-attrs" value="- store : Map&lt;Long, Product&gt;&#xa;- nextId : Long" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;fontColor=#000000;" vertex="1" parent="inmem">
+          <mxGeometry y="28" width="460" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="inmem-line" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#000000;" vertex="1" parent="inmem">
+          <mxGeometry y="72" width="460" height="8" as="geometry"/>
+        </mxCell>
+        <mxCell id="inmem-methods" value="+ findAll() : List&lt;Product&gt;&#xa;+ findById(id : Long) : Optional&lt;Product&gt;&#xa;+ save(product : Product) : Product&#xa;+ delete(id : Long) : void" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=6;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;fontColor=#000000;" vertex="1" parent="inmem">
+          <mxGeometry y="80" width="460" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="dep1" value="" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="controller" target="service">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="dep2" value="" style="endArrow=open;endFill=0;endSize=12;dashed=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="service" target="repo">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="real" value="" style="endArrow=block;endFill=0;endSize=16;dashed=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="inmem" target="repo">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
